@@ -32,7 +32,7 @@ A CLI usa o `vercel.json` automaticamente.
 
 ## Domínio
 
-Depois do primeiro deploy, em Project Settings > Domains, adicione `sdgporthub.com` e aponte o DNS conforme as instruções da Vercel.
+O app publicado fica em https://sdg-port-hub-sable.vercel.app. Para usar um domínio próprio, adicione-o em Project Settings > Domains e aponte o DNS conforme as instruções da Vercel.
 
 ## Observação sobre o erro anterior
 

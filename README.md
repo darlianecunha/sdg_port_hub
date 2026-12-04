@@ -13,9 +13,9 @@ The React/TypeScript application that implements the SDG Attributes framework of
 
 Live app: [sdg-port-hub-sable.vercel.app](https://sdg-port-hub-sable.vercel.app)
 
-The citable software record (licence, CITATION.cff, article metadata) lives in [atributosods](https://github.com/darlianecunha/atributosods). This repository is the application source. The public URL is [sdg-port-hub-sable.vercel.app](https://sdg-port-hub-sable.vercel.app).
+The citable software record (licence, CITATION.cff, article metadata) lives in [atributosods](https://github.com/darlianecunha/atributosods). This repository is the application source.
 
-The software DOI used here is the Zenodo **concept DOI** [10.5281/zenodo.20708457](https://doi.org/10.5281/zenodo.20708457), which always resolves to the latest version. The version DOI for the current archive (v0.1.0, 15 June 2026) is [10.5281/zenodo.20708458](https://doi.org/10.5281/zenodo.20708458). They are not two different records: the `atributosods` README badge pointed at the version DOI, while this repo's JSON-LD already used the concept DOI. For citations that should remain valid after a new release, use the concept DOI.
+The software DOI used here is the Zenodo **concept DOI** [10.5281/zenodo.20708457](https://doi.org/10.5281/zenodo.20708457), which always resolves to the latest version. The version DOI for the current archive (v0.1.0, 15 June 2026) is [10.5281/zenodo.20708458](https://doi.org/10.5281/zenodo.20708458). Both DOIs belong to the same Zenodo record. For citations that should remain valid after a new release, use the concept DOI.
 
 ## How the model works
 
@@ -28,7 +28,7 @@ The indicator list and criteria are in `client/src/lib/sdgData.ts`, described th
 | 2 | Third level (yellow) |
 | 3 | Fourth level (green) |
 
-TODO: the generic 0–3 labels ("no evidence" … "best practice") are written up in the `atributosods` README and the paper; they are not stated as a single table in this repo. Uncomment or copy them here if you want the same wording.
+The generic wording of the 0–3 scale (0 = no evidence of action, 1 = initial actions, 2 = consolidated measures, 3 = best practices) is given in the [`atributosods`](https://github.com/darlianecunha/atributosods) README and in the paper.
 
 | SDG | Theme | Indicators | Max score |
 |---|---|---:|---:|
@@ -47,7 +47,7 @@ The app has two tabs: **Indicators Reference** and **Simulation Tool**. Scores l
 
 ## How to run
 
-The app is a Vite + React SPA. `package.json` pins `pnpm@10.4.1` as the package manager. Node is not pinned; use a current LTS. TODO: add an `engines` field if you want a required Node version.
+The app is a Vite + React SPA. `package.json` pins `pnpm@10.4.1` as the package manager. Node is not pinned; use a current LTS.
 
 ```bash
 pnpm install
@@ -72,8 +72,6 @@ Cunha, D. R., Costa, M. D. C., Oliveira, C. B. M., & Pereira, N. N. (2025). SDG 
 
 Cunha, D., Oliveira, C. B. M., & Costa, M. D. C. (2026). *Atributos ODS* [Software]. Zenodo. https://doi.org/10.5281/zenodo.20708457
 
-(The wording above is taken from `client/index.html`.)
-
 ## Licence
 
-[MIT](LICENSE) © 2026 Darliane Ribeiro Cunha, as already declared in `package.json` (`"license": "MIT"`). `package.json` does not list copyright holders beyond that field; the authors named in the app's JSON-LD are Darliane Ribeiro Cunha, Clóvis Bôsco Mendonça Oliveira and Markus Dannyllo Carneiro Costa. TODO: confirm whether co-authors should be added to the copyright line.
+[MIT](LICENSE) © 2026 Darliane Ribeiro Cunha, Clóvis Bôsco Mendonça Oliveira and Markus Dannyllo Carneiro Costa, as declared in `package.json` (`"license": "MIT"`).
